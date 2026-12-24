@@ -1,0 +1,9 @@
+# Datos y salidas
+datos/
+*.dta
+*.csv
+*.xlsx
+*.xls
+*.log
+*.smcl
+.DS_Store
